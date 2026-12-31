@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quadratic Equation Solver</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <h1>Quadratic Solver</h1>
+    <p class="subtitle">Enter coefficients for <strong>ax² + bx + c = 0</strong></p>
+
+    <div class="inputs">
+      <div class="field">
+        <label for="a">a</label>
+        <input type="number" id="a" placeholder="1" step="any" />
+      </div>
+      <div class="field">
+        <label for="b">b</label>
+        <input type="number" id="b" placeholder="-5" step="any" />
+      </div>
+      <div class="field">
+        <label for="c">c</label>
+        <input type="number" id="c" placeholder="6" step="any" />
+      </div>
+    </div>
+
+    <div class="buttons">
+      <button id="solve-btn" onclick="solveQuadratic()">Solve Equation</button>
+      <button id="practice-btn" class="secondary" onclick="generatePractice()">Random Practice Problem</button>
+    </div>
+
+    <div id="practice-banner" class="banner hidden"></div>
+
+    <div id="result-wrapper" class="hidden">
+      <div id="result" class="result"></div>
+      <button id="copy-btn" class="copy-btn" onclick="copySteps()">📋 Copy Steps</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
